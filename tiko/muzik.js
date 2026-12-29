@@ -1,0 +1,1 @@
+/* sanat/muzik.py üretir: döngü uzunluğu (sn) */const MUZIK_UZ={"ana_sayfa": 32.72728, "antik": 30.0, "misir": 31.30435, "sovalye": 27.69231, "dino": 34.28571, "modern": 34.28571, "ana": 38.4, "final": 0};

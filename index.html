@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>YaHaTu Game Studio</title>
-<meta name="description" content="YaHaTu Game Studio makes small, cheerful games for everyone. Play Nomi: Eat the Universe!">
+<meta name="description" content="YaHaTu Game Studio makes small, cheerful games for everyone. Play Tiko: Eyes Shut and Nomi: Eat the Universe!">
 <meta name="theme-color" content="#1B1C42">
 <meta property="og:title" content="YaHaTu Game Studio">
-<meta property="og:description" content="Small games, big smiles. Play Nomi: Eat the Universe!">
+<meta property="og:description" content="Small games, big smiles. Play Tiko: Eyes Shut and Nomi: Eat the Universe!">
 <meta property="og:image" content="https://studio.hasanturan.com/nomi/og.png">
 <meta property="og:url" content="https://studio.hasanturan.com/">
 <link rel="canonical" href="https://studio.hasanturan.com/">
@@ -38,6 +38,7 @@
   .sub { margin: 0; color: var(--violet); font-weight: 600; letter-spacing: .5em; font-size: 15px; text-indent: .5em; }
   .tag { color: var(--muted); font-size: 19px; margin: 18px 0 0; }
   h2 { font-size: 22px; font-weight: 600; margin: 36px 0 14px; }
+  .game + .game { margin-top: 18px; }
   .game { display: grid; grid-template-columns: 132px 1fr; gap: 22px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 22px; }
   .game img { width: 132px; height: 132px; border-radius: 28px; display: block; }
   .game h3 { margin: 0; font-size: 26px; font-weight: 600; }
@@ -94,6 +95,18 @@
   </section>
 
   <h2><span data-l="en">Our games</span><span data-l="tr">Oyunlarımız</span></h2>
+  <article class="game">
+    <img src="/tiko/icon-512.png" alt="Tiko" width="132" height="132">
+    <div>
+      <h3><span data-l="en">Tiko: Eyes Shut</span><span data-l="tr">Tiko: Kapa Gözünü</span></h3>
+      <p><span data-l="en">Museum statues walk only when no one is looking. Hold to shut your eyes, let go at the right moment and send them home before sunrise. 120 rooms, one finger. Free, no account needed.</span><span data-l="tr">Müzedeki heykeller yalnız kimse bakmayınca yürür. Basılı tut, gözünü kapa; tam zamanında bırak ve güneş doğmadan hepsini yerine gönder. 120 oda, tek parmak. Ücretsiz, hesap gerekmez.</span></p>
+      <div class="btns">
+        <a class="btn play" href="/tiko/">▶ <span data-l="en">Play in browser</span><span data-l="tr">Tarayıcıda oyna</span></a>
+        <a class="btn link" href="/tiko/gizlilik.html"><span data-l="en">Privacy policy</span><span data-l="tr">Gizlilik politikası</span></a>
+      </div>
+    </div>
+  </article>
+
   <article class="game">
     <img src="/nomi/icon-512.png" alt="Nomi" width="132" height="132">
     <div>
