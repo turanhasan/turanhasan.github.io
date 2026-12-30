@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.yahatu.kivo",
+   "sha256_cert_fingerprints": [
+    "4A:24:CB:93:CE:33:DD:40:8D:48:87:99:F5:26:57:2E:D2:C7:53:0D:3E:86:C9:2F:68:78:50:8E:71:A9:2A:C8"
+   ]
+  }
+ }
+]

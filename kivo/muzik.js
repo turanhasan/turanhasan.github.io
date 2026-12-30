@@ -1,0 +1,1 @@
+/* sanat/muzik.py üretir: döngü uzunluğu (sn) */const MUZIK_UZ={"ev": 34.28571, "fener": 36.92308, "saat": 32.0, "bahce": 38.4, "buz": 35.55556, "kor": 24.8276, "gok": 25.71429, "final": 0};
